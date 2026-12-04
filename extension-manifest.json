@@ -1,0 +1,44 @@
+{
+  "name": "App Builder Tester",
+  "id": "app-builder-tester",
+  "description": "AEM Assets View App Builder extension (Details & Browse)",
+  "version": "0.0.1",
+  "detailsSidePanels": [
+    {
+      "tooltip": "Custom Panel",
+      "title": "Custom Panel",
+      "icon": "Extension",
+      "id": "custom-panel",
+      "componentName": "PanelCustomPanel"
+    }
+  ],
+  "actionBarActions": [
+    {
+      "label": "Custom Action",
+      "icon": "Actions",
+      "needsModal": true,
+      "modalTitle": "Custom Action",
+      "modalType": "modal",
+      "modalSize": "M",
+      "id": "custom-action",
+      "componentName": "ModalCustomAction"
+    }
+  ],
+  "headerMenuButtons": [
+    {
+      "label": "Custom Button",
+      "icon": "App",
+      "needsModal": true,
+      "modalTitle": "Custom Button",
+      "modalType": "modal",
+      "modalSize": "M",
+      "id": "custom-button",
+      "componentName": "ModalCustomButton"
+    }
+  ],
+  "runtimeActions": [
+    {
+      "name": "generic"
+    }
+  ]
+}
