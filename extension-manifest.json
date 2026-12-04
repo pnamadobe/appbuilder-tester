@@ -5,35 +5,24 @@
   "version": "0.0.1",
   "detailsSidePanels": [
     {
-      "tooltip": "Custom Panel",
-      "title": "Custom Panel",
+      "tooltip": "App Builder Tester",
+      "title": "App Builder Side Rail",
       "icon": "Extension",
-      "id": "custom-panel",
-      "componentName": "PanelCustomPanel"
+      "id": "tester-side-panel",
+      "componentName": "PanelTester"
     }
   ],
-  "actionBarActions": [
-    {
-      "label": "Custom Action",
-      "icon": "Actions",
-      "needsModal": true,
-      "modalTitle": "Custom Action",
-      "modalType": "modal",
-      "modalSize": "M",
-      "id": "custom-action",
-      "componentName": "ModalCustomAction"
-    }
-  ],
+  "actionBarActions": [],
   "headerMenuButtons": [
     {
-      "label": "Custom Button",
-      "icon": "App",
+      "label": "TESTER",
+      "icon": "Beaker",
       "needsModal": true,
-      "modalTitle": "Custom Button",
+      "modalTitle": "TESTER — Adobe App Builder Extensions",
       "modalType": "modal",
       "modalSize": "M",
-      "id": "custom-button",
-      "componentName": "ModalCustomButton"
+      "id": "tester-button",
+      "componentName": "ModalTester"
     }
   ],
   "runtimeActions": [

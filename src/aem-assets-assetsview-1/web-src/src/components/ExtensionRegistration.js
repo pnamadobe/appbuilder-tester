@@ -13,96 +13,67 @@ function ExtensionRegistration() {
       id: extensionId,
       methods: {
         actionBar: {
-          async getActions({ context, resourceSelection }) {
-            // YOUR ACTION BAR ACTIONS CODE SHOULD BE HERE
-            return [
-              {
-                'id': 'custom-action',
-                'icon': 'Actions',
-                'label': 'Custom Action',
-                'onClick': async () => {
-                  // openDialog: ({ title, contentUrl, type, size, payload }) => {},
-                  guestConnection.host.modal.openDialog({
-                    title: 'Custom Action',
-                    contentUrl: '/#modal-custom-action',
-                    type: 'modal',
-                    size: 'M',
-                    payload: { /* arbitrary payload */ }
-                  });
-                },
-              },
-            ];
-          },
-          async getHiddenBuiltInActions({ context, resourceSelection }) {
+          async getActions() {
             return [];
           },
-          async overrideBuiltInAction({ actionId, context, resourceSelection }) {
-            // perform some custom tasks
-            // override built-in action by return true;
-            // return true;
-            // or return false to continue with built-in action
+          async getHiddenBuiltInActions() {
+            return [];
+          },
+          async overrideBuiltInAction() {
             return false;
           },
         },
         quickActions: {
-          async getHiddenBuiltInActions({ context, resource }) {
+          async getHiddenBuiltInActions() {
             return [];
           },
-          async overrideBuiltInAction({ actionId, context, resource }) {
-            // perform some custom tasks
-            // override built-in action by return true;
-            // return true;
-            // or return false to continue with built-in action
+          async overrideBuiltInAction() {
             return false;
           },
         },
         detailSidePanel: {
-          getPanels(resource) {
-            // YOUR SIDE PANELS CODE SHOULD BE HERE
+          getPanels() {
             return [
               {
-                id: 'custom-panel',
-                tooltip: 'Custom Panel',
+                id: 'tester-side-panel',
+                tooltip: 'App Builder Tester',
                 icon: 'Extension',
-                title: 'Custom Panel',
-                contentUrl: '/#custom-panel',
+                title: 'App Builder Side Rail',
+                contentUrl: '/#panel-tester',
                 reloadOnThemeChange: true,
               },
             ];
           },
-          async getHiddenBuiltInPanels({ resource }) {
+          async getHiddenBuiltInPanels() {
             return [];
           },
-          async overrideBuiltInPanel({ panelId, resource }) {
+          async overrideBuiltInPanel() {
             return null;
           },
         },
         headerMenu: {
-          async getButtons({ context, resource }) {
-            // YOUR HEADER MENU BUTTONS SHOULD BE RETURNED IN THE ARRAY
+          async getButtons() {
             return [
               {
-                'id': 'custom-button',
-                'icon': 'App',
-                'label': 'Custom Button',
-                'onClick': async () => {
+                id: 'tester-button',
+                icon: 'Beaker',
+                label: 'TESTER',
+                onClick: async () => {
                   guestConnection.host.modal.openDialog({
-                    title: 'Custom Button',
-                    contentUrl: '/#modal-custom-button',
+                    title: 'TESTER — Adobe App Builder Extensions',
+                    contentUrl: '/#modal-tester',
                     type: 'modal',
                     size: 'M',
-                    payload: { /* arbitrary payload */ }
+                    payload: {},
                   });
                 },
               },
             ];
           },
-          async getHiddenButtonIds({ context, resource }) {
+          async getHiddenButtonIds() {
             return [];
           },
-          async overrideButton({ buttonId, context, resource }) {
-            // perform some custom tasks
-            // return true to skip built-in handler; return false to use built-in handler
+          async overrideButton() {
             return false;
           },
         },
